@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Thalassa Privé — Santorini</title>
+  
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <!-- ===================== HEADER ===================== -->
+  <header aria-label="Primary header">
+    <div class="container nav">
+      <a class="brand" href="#" aria-label="Thalassa Privé Home">
+        <span class="logo" aria-hidden="true"></span>
+        <h3>Thalassa Privé</h3>
+      </a>
+
+      <nav aria-label="Main navigation">
+        <ul>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#reserve">Reserve</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li><a href="#map" class="pill">Santorini</a></li>
+        </ul>
+      </nav>
+
+      <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="drawer">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <!-- Mobile Drawer -->
+    <aside class="drawer" id="drawer" role="dialog" aria-modal="true" aria-label="Mobile navigation">
+      <div style="display:flex;justify-content:space-between;align-items:center">
+        <div class="brand"><span class="logo"></span><h3>Thalassa Privé</h3></div>
+        <button class="btn btn--ghost" id="closeDrawer" aria-label="Close menu">Close</button>
+      </div>
+      <ul>
+        <li><a href="#menu" onclick="closeDrawer()">Menu</a></li>
+        <li><a href="#gallery" onclick="closeDrawer()">Gallery</a></li>
+        <li><a href="#reserve" onclick="closeDrawer()">Reserve</a></li>
+        <li><a href="#contact" onclick="closeDrawer()">Contact</a></li>
+        <li><a href="#map" class="pill" onclick="closeDrawer()">Santorini</a></li>
+      </ul>
+    </aside>
+  </header>
+
+  <!-- ===================== HERO ===================== -->
+  <section class="hero" role="banner">
+    <div class="hero-inner container">
+      <div class="crest" aria-hidden="true">
+        <!-- Minimalist trident (Aegean emblem) -->
+        <svg viewBox="0 0 64 64" aria-hidden="true">
+          <path d="M32 8c5 0 9 4 9 9v4h4V17c0-7.2-5.8-13-13-13S19 9.8 19 17v4h4v-4c0-5 4-9 9-9z" opacity=".55"/>
+          <path d="M30 21h4v31c0 2.2-1.8 4-4 4s-4-1.8-4-4V36h4v16c0 .6.4 1 1 1s1-.4 1-1V21z"/>
+          <path d="M18 25l-6 6h8l6-6h-8zm28 0h-8l6 6h8l-6-6z" opacity=".7"/>
+        </svg>
+      </div>
+      <h1>Where the Aegean Meets Gold</h1>
+      <p>Fine dining carved into Santorini’s cliffs. Sun‑bleached whites, deep Aegean blues, and quiet gold accents—an evening for connoisseurs.</p>
+      <div class="ctas">
+        <a href="#reserve" class="btn" aria-label="Reserve a table">Reserve a Table</a>
+        <a href="#menu" class="btn btn--ghost" aria-label="Explore the menu">Explore Menu</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== RESERVATION ===================== -->
+  <section id="reserve" class="reservation">
+    <div class="container panel elevated">
+      <form class="res-grid" aria-label="Table reservation form">
+        <div>
+          <div style="display:grid;gap:.6rem;margin-bottom:.6rem">
+            <label for="date">Date</label>
+            <input id="date" type="date" required>
+          </div>
+          <div style="display:grid;gap:.6rem;margin-bottom:.6rem">
+            <label for="time">Time</label>
+            <input id="time" type="time" required>
+          </div>
+          <div style="display:grid;gap:.6rem">
+            <label for="guests">Guests</label>
+            <select id="guests" required>
+              <option value="2">2</option>
+              <option value="3">3</option>
+              <option value="4">4</option>
+              <option value="5">5</option>
+              <option value="6">6</option>
+            </select>
+          </div>
+        </div>
+        <div>
+          <div style="display:grid;gap:.6rem;margin-bottom:.6rem">
+            <label for="name">Name</label>
+            <input id="name" type="text" placeholder="Full name" required>
+          </div>
+          <div style="display:grid;gap:.6rem;margin-bottom:.6rem">
+            <label for="phone">Phone</label>
+            <input id="phone" type="tel" placeholder="Contact number" required>
+          </div>
+          <button class="btn" type="submit">Book Your Evening</button>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <!-- ===================== MENU HIGHLIGHTS ===================== -->
+  <section id="menu">
+    <div class="container">
+      <div class="section-head">
+        <h2>Signature Indulgences</h2>
+        <span class="tag">Curated for connoisseurs</span>
+      </div>
+
+      <div class="cards">
+        <article class="card">
+          <img src="https://i.pinimg.com/1200x/77/1d/07/771d079a75f221323b25f754d4ab544a.jpg" alt="Bluefin toro with gold leaf and caviar"/>
+          <div class="info">
+            <h3>Bluefin Toro • Caviar • Gold</h3>
+            <p class="subtle">Hand‑cut toro, Oscietra pearls, whisper of yuzu smoke.</p>
+            <div class="price">€180</div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://i.pinimg.com/1200x/b6/1e/12/b61e122416f7de89957eba94c2d4e376.jpg" alt="Lobster Thermidor on marble plate"/>
+          <div class="info">
+            <h3>Caldera Lobster Thermidor</h3>
+            <p class="subtle">Thermal‑baked Santorini lobster, saffron sabayon, brandy flame.</p>
+            <div class="price">€220</div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://i.pinimg.com/1200x/c3/57/af/c357af190bb6746b2c6b3d7857800d0d.jpg" alt="Wagyu steak sliced on dark board"/>
+          <div class="info">
+            <h3>Wagyu A5 by the Cliffs</h3>
+            <p class="subtle">Charred over olive wood, black truffle demi‑glace.</p>
+            <div class="price">€260</div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== GALLERY CAROUSEL ===================== -->
+  <section id="gallery">
+    <div class="container">
+      <div class="section-head">
+        <h2>Gallery</h2>
+        <span class="tag">Aegean afterglow</span>
+      </div>
+      <div class="carousel elevated" aria-roledescription="carousel" aria-label="Restaurant ambience gallery">
+        <div class="carousel-track" id="track">
+          <img src="https://i.pinimg.com/1200x/26/09/9e/26099e34b7cb1f6e31ddeacf5a9872c1.jpg" alt="Santorini cliffside sunset with blue domes"/>
+          <img src="https://i.pinimg.com/736x/5f/60/eb/5f60eb89198d8c012e513af4913097d6.jpg" alt="Elegant table setting with gold accents"/>
+          <img src="https://i.pinimg.com/1200x/ad/1d/67/ad1d671fe1b22caeb004bcc6035e323b.jpg">
+          <img src="https://i.pinimg.com/736x/b7/88/de/b788de274226a8db661166fa38ba1202.jpg">
+        </div>
+        <button class="prev" aria-label="Previous" id="prev">&#10094;</button>
+        <button class="next" aria-label="Next" id="next">&#10095;</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== MAP & CONTACT ===================== -->
+  <section id="contact">
+    <div class="container">
+      <div class="section-head">
+        <h2>Visit & Enquiries</h2>
+        <span class="tag">We’d love to host you</span>
+      </div>
+
+      <div class="contact-wrap">
+        <div class="contact-card" id="map">
+          <h3>Find Us in Oia</h3>
+          <p class="mini">Perched above the caldera • Oia, Santorini</p>
+          <div style="border-radius:14px; overflow:hidden; border:1px solid rgba(0,0,0,.06)">
+            <iframe title="Google Map — Oia, Santorini" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3167.562335345421!2d25.374!3d36.461!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1499cb9d6a14d2ff%3A0x8b5ef0b5f3d2e3b2!2sOia%2C%20Santorini!5e0!3m2!1sen!2sgr!4v1682512345678" width="100%" height="300" style="border:0" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          </div>
+        </div>
+
+        <div class="contact-card">
+          <h3>Private Concierge</h3>
+          <form aria-label="Contact form">
+            <div class="row">
+              <input type="text" placeholder="Full name" required>
+              <input type="email" placeholder="Email address" required>
+            </div>
+            <div class="row">
+              <input type="tel" placeholder="Phone" required>
+              <input type="text" placeholder="Preferred date / time">
+            </div>
+            <textarea placeholder="Tell us about the occasion—anniversary, proposal, corporate soirée…"></textarea>
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:.6rem;flex-wrap:wrap;margin-top:.6rem">
+              <label class="mini" style="display:flex;align-items:center;gap:.4rem">
+                <input type="checkbox" required>
+                I agree to the privacy policy
+              </label>
+              <button class="btn" type="submit">Send Enquiry</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4>Thalassa Privé</h4>
+          <p class="mini">A sanctum of fine dining etched into the caldera. Minimalist Cycladic geometry, Aegean blues, and restrained gold: luxury whispered, never shouted.</p>
+        </div>
+        <div>
+          <h4>Visit</h4>
+          <p class="mini subtle">Oia, Santorini 847 02<br>Greece</p>
+          <p class="mini subtle">+30 210 000 0000</p>
+        </div>
+        <div>
+          <h4>About</h4>
+          <p class="mini subtle">Our Story<br>Chefs & Cellar<br>Careers</p>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <p class="mini subtle">concierge@thalassaprive.com<br>press@thalassaprive.com</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <small class="subtle">© <span id="year"></span> Thalassa Privé. All rights reserved.</small>
+        <small class="subtle">Design by Ameer X AI X Art • Crafted with love & code.</small>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js">
+    
+  </script>
+</body>
+</html>
